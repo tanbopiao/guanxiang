@@ -1,0 +1,6 @@
+# algorithm-visualizer NOTICE（上站用草稿）
+本仓为 algorithm-visualizer/algorithm-visualizer 的收编存档（观象，guanxiang）。
+- 上游：https://github.com/algorithm-visualizer/algorithm-visualizer
+- 许可：MIT（Copyright (c) 2019 Jinseo Jason Park），原样保留于 LICENSE
+- 原版 README 存档于 docs/README-upstream.md
+- 本仓仅做存档与社区延续，代码底层不做重写
